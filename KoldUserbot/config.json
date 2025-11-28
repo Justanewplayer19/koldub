@@ -1,0 +1,10 @@
+{
+    "token": "ExampleTokenHere",
+    "prefix": ">",
+    "prefix_info": "set to 'none' to disable prefix (only mentions will work)",
+    "delete_after": 5,
+    "embed_color": "0x2b2d31",
+    "auto_delete_commands": true,
+    "help_welcome": "MADE BY KYRI\nKYRI RUNS ALL SELFBOTS SKIDDED WITH GPT \ud83e\udd23",
+    "twitch_url": "https://twitch.tv/witheredheartz"
+}

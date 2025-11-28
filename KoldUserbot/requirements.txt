@@ -1,0 +1,10 @@
+git+https://github.com/dolfies/discord.py-self.git
+aiohttp
+aiofiles
+pytz
+colorama
+requests
+PyNaCl
+websocket
+psutil
+pystyle
